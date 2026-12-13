@@ -17,6 +17,29 @@ The repository currently includes practice code for:
 - If-Else
 - Pattern Printing
 
+## Repository Structure
+
+```text
+src/
+├── Arrays/
+├── basics/
+├── BinarySearch/
+├── IfElse/
+├── Loops/
+├── PatternPrinting/
+├── SortingTechniques/
+└── Strings/
+```
+
+## How I'm Learning
+
+My approach to learning DSA involves:
+
+- Revising concepts through lectures.
+- Understanding and implementing code examples.
+- Practising problems independently.
+- Improving problem-solving skills through regular practice.
+
 More topics and problem solutions will be added as I progress.
 
 ## Language
